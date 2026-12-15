@@ -1,5 +1,5 @@
 {
-    "monitoring_timestamp": "2026-12-14T15:21:22.841861+00:00",
+    "monitoring_timestamp": "2026-12-15T20:04:39.481487+00:00",
     "overall_status": "DRIFT_DETECTED",
     "production_model": {
         "model_name": "LightGBM",
